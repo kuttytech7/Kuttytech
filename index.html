@@ -1,0 +1,146 @@
+Keezha irukkura code box-la **Copy** button-a thotta full code copy aagum. Adha `index.html` nu save pannunga.
+
+```html
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kutti Tech</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#050505;color:#00ff66;font-family:monospace;text-align:center;padding:24px 16px}
+main{max-width:440px;margin:auto;border:2px solid #00ff66;border-radius:22px;padding:28px 18px;box-shadow:0 0 25px #00ff6688;animation:border 3s linear infinite}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:radial-gradient(#0f6 1.5px,transparent 2px),radial-gradient(#f33 1.5px,transparent 2px);background-size:60px 90px,110px 130px;opacity:.45;animation:rain 6s linear infinite}
+.logo{display:block;width:130px;height:130px;margin:auto;border:3px solid #00ff66;border-radius:50%;object-fit:cover;animation:float 3s ease-in-out infinite,spin 6s linear infinite}
+h1{font-size:34px;margin:14px auto 0;overflow:hidden;white-space:nowrap;width:13ch;animation:type 3s steps(13) infinite alternate,blink 1s infinite}
+h2{font-size:20px;margin-top:28px;animation:bounce 1.4s ease-in-out infinite}
+p{color:#cfe;margin-top:10px;line-height:1.7;overflow-wrap:anywhere;animation:fade 2.5s ease-in-out infinite alternate}
+a{display:block;margin-top:12px;padding:15px;border:1px solid #00ff66;border-radius:12px;color:#00ff66;text-decoration:none;font-size:17px;font-weight:bold;animation:up .8s both}
+a:not(.sub):not(.thumb){background:linear-gradient(110deg,transparent 40%,#0f64 50%,transparent 60%) 0 0/300% 100%;animation:up .8s both,shine 2.5s linear infinite}
+.sub{background:#f00;border-color:#f00;color:#fff;font-size:20px;margin-top:22px;animation:pulse 1s infinite,shake 2.5s infinite}
+.thumb{padding:0;overflow:hidden}
+.thumb img{display:block;width:100%}
+
+#load{position:fixed;inset:0;z-index:20;background:#000;display:grid;place-items:center;font-size:36px;animation:hide .5s 2s forwards}
+#mx{position:fixed;inset:0;width:100%;height:100%;z-index:-1;opacity:.35}
+.x button,.x input,.x select{width:100%;margin-top:10px;padding:14px;border:1px solid #0f6;border-radius:12px;background:#000;color:#0f6;font:16px monospace}
+.row{display:flex;gap:10px;overflow-x:auto;margin-top:10px}
+.row a{flex:0 0 75%;margin:0;padding:0}
+.row img{width:100%;display:block;border-radius:12px}
+.c{position:fixed;top:-10px;width:9px;height:14px;z-index:15;animation:fall 2s linear forwards}
+html.light{filter:invert(1) hue-rotate(180deg)}
+html.light img{filter:invert(1) hue-rotate(180deg)}
+
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes blink{50%{text-shadow:0 0 30px #00ff66}}
+@keyframes pulse{50%{transform:scale(1.06);box-shadow:0 0 30px #f00}}
+@keyframes rain{to{background-position:0 540px,0 780px}}
+@keyframes border{33%{border-color:#f33;box-shadow:0 0 35px #f33}66%{border-color:#0ff;box-shadow:0 0 35px #0ff}}
+@keyframes spin{to{rotate:y 360deg}}
+@keyframes type{0%{width:0}70%,100%{width:13ch}}
+@keyframes bounce{50%{transform:translateY(-8px)}}
+@keyframes shine{from{background-position:100% 0}to{background-position:-50% 0}}
+@keyframes shake{80%,90%{rotate:-3deg}85%,95%{rotate:3deg}}
+@keyframes fade{from{opacity:.65}}
+@keyframes hide{to{opacity:0;visibility:hidden}}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+</style>
+</head>
+<body>
+<main>
+<img class="logo" src="logo.png" alt="Kutti Tech">
+<h1>&gt; Kutti Tech</h1>
+<p>Tech videos, simple ah puriyura madhiri</p>
+
+<a href="https://youtube.com/@kuttytech7">▶ YouTube</a>
+<a href="https://www.instagram.com/itz_me_sk_cute">📸 Instagram</a>
+<a href="https://whatsapp.com/channel/0029VbEJaz16WaKs7m1Cqr0w">💬 WhatsApp Channel</a>
+<a href="https://t.me/kuttytech7">✈ Telegram</a>
+<a class="sub" href="https://youtube.com/@kuttytech7?sub_confirmation=1">🔔 Please Subscribe</a>
+
+<h2>🎬 Latest Video</h2>
+<a class="thumb" href="https://youtu.be/Nze7IutwG24"><img src="thumb.jpg" alt="Latest video"></a>
+<a href="https://youtu.be/Nze7IutwG24">▶ Watch Video</a>
+
+<h2>🚀 Planning to Start Your Online Business?</h2>
+<p>Get professional GST Registration and E-commerce support with <b>FOHZO</b> – Your E-commerce &amp; Digital Growth Partner.</p>
+
+<h2>Our Services</h2>
+<p>✅ GST Registration &amp; Filing<br>✅ Amazon, Flipkart &amp; Meesho Seller Support<br>✅ Etsy Seller Support<br>✅ LUT &amp; Payoneer Assistance<br>✅ MSME Registration<br>✅ Product Listing &amp; E-commerce Growth</p>
+
+<a href="tel:+919363104758">📞 Call: 93631 04758</a>
+<a href="https://wa.me/919363104758">💬 WhatsApp: 93631 04758</a>
+<a href="https://fohzo.com">🌐 fohzo.com</a>
+<a href="https://www.instagram.com/fohzo_official/">📸 FOHZO Instagram</a>
+
+<p><b>FOHZO – Let's Build &amp; Grow Your Online Business!</b></p>
+<p>#GSTRegistration #AmazonSeller #FlipkartSeller #MeeshoSeller #EtsySeller #EcommerceServices #FOHZO</p>
+
+<div class="x">
+<h2>🎞 More Videos</h2>
+<div class="row" id="vids"></div>
+<h2>📝 FOHZO Enquiry</h2>
+<input id="nm" placeholder="Unga peru">
+<select id="sv">
+<option>GST Registration</option>
+<option>Seller Support</option>
+<option>MSME Registration</option>
+<option>Product Listing</option>
+</select>
+<button id="send">💬 WhatsApp-la anuppu</button>
+<button id="share">🔗 Share</button>
+<button id="mode">🌓 Dark / Light</button>
+</div>
+
+<p>🔒 Safe and Secure</p>
+<p>Nandri! Meendum varunga 🙏</p>
+</main>
+
+<div id="load">&gt; Kutti Tech</div>
+<canvas id="mx"></canvas>
+
+<script>
+// Video ID-gala inga serunga
+const ids=['Nze7IutwG24'];
+const $=i=>document.getElementById(i);
+ids.forEach(v=>$('vids').innerHTML+=`<a href="https://youtu.be/${v}"><img src="https://img.youtube.com/vi/${v}/hqdefault.jpg" alt="Video"></a>`);
+
+$('send').onclick=()=>location.href='https://wa.me/919363104758?text='+encodeURIComponent(`Vanakkam, naan ${$('nm').value}. ${$('sv').value} pathi therinjukanum.`);
+
+$('share').onclick=()=>{
+  if(navigator.share) navigator.share({title:'Kutti Tech',url:location.href}).catch(()=>{});
+  else navigator.clipboard.writeText(location.href).then(()=>$('share').textContent='✅ Link copied').catch(()=>{});
+};
+
+$('mode').onclick=()=>document.documentElement.classList.toggle('light');
+
+const sub=document.querySelector('.sub');
+sub.target='_blank';
+sub.addEventListener('click',()=>{
+  for(let i=0;i<80;i++){
+    const c=document.createElement('i');
+    c.className='c';
+    c.style.cssText=`left:${Math.random()*100}vw;background:hsl(${Math.random()*360},100%,55%);animation-delay:${Math.random()/2}s`;
+    document.body.append(c);
+    setTimeout(()=>c.remove(),3000);
+  }
+});
+
+const m=$('mx'),g=m.getContext('2d');
+let y=[];
+function size(){m.width=innerWidth;m.height=innerHeight;y=Array(Math.ceil(m.width/16)).fill(0)}
+size();onresize=size;
+setInterval(()=>{
+  g.fillStyle='rgba(5,5,5,.1)';g.fillRect(0,0,m.width,m.height);
+  g.fillStyle='#0f6';g.font='14px monospace';
+  y.forEach((v,i)=>{
+    g.fillText(String.fromCharCode(48+Math.random()*75),i*16,v);
+    y[i]=v>m.height&&Math.random()>.97?0:v+16;
+  });
+},60);
+</script>
+</body>
+</html>
+```
